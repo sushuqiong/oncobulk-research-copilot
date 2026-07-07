@@ -1,0 +1,4 @@
+interface:
+  display_name: "OncoBulk Research Copilot"
+  short_description: "Privacy-aware helper for tumor transcriptome studies"
+  default_prompt: "Use $oncobulk-research-copilot to route my tumor transcriptome study, protect sensitive data, and prepare a reusable methods pack."
