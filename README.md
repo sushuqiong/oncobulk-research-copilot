@@ -59,6 +59,14 @@ Many transcriptome skills are powerful but hard to reuse: they mix private paths
 
 `Use $oncobulk-research-copilot to turn my finished DEG and immune results into a methods paragraph, dataset card, and figure captions.`
 
+## Usage snapshot | 实际调用示意
+
+![Usage example](./assets/usage-example.png)
+
+One natural-language request can be routed into the right lane, then turned into scaffolded analysis outputs and paper-ready writing support.
+
+你不需要先翻完整个 skill 文件夹，直接把输入类型、研究目标和是否涉及本地敏感数据说清楚，skill 就会先分流、再组织输出。
+
 ## Repository structure | 仓库结构
 
 ```text
