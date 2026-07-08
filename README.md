@@ -1,6 +1,6 @@
 # OncoBulk Research Copilot
 
-![OncoBulk Research Copilot banner](./assets/cover-banner.svg)
+![OncoBulk Research Copilot banner](./assets/readme-cover.png)
 
 **Bilingual, privacy-aware skill for tumor-focused medical graduate students working with GEO, TCGA, and local expression matrices.**
 
