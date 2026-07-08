@@ -1,6 +1,6 @@
 # OncoBulk Research Copilot
 
-![OncoBulk Research Copilot banner](./assets/readme-cover.png)
+![OncoBulk Research Copilot banner](https://raw.githubusercontent.com/sushuqiong/oncobulk-research-copilot/main/assets/readme-cover.png)
 
 **Bilingual, privacy-aware skill for tumor-focused medical graduate students working with GEO, TCGA, and local expression matrices.**
 
@@ -61,7 +61,7 @@ Many transcriptome skills are powerful but hard to reuse: they mix private paths
 
 ## Usage snapshot | 实际调用示意
 
-![Usage example](./assets/usage-example.png)
+![Usage example](https://raw.githubusercontent.com/sushuqiong/oncobulk-research-copilot/main/assets/usage-example.png)
 
 One natural-language request can be routed into the right lane, then turned into scaffolded analysis outputs and paper-ready writing support.
 
