@@ -87,6 +87,7 @@ oncobulk-research-copilot/
 - `references/immune-lane.md`
 - `references/methods-pack.md`
 - `references/publication-checklist.md`
+- `references/release-process.md`
 
 ### Scripts
 
@@ -119,6 +120,12 @@ This repo is **not** intended for raw PHI, direct patient identifiers, or redist
 - local de-identified matrix organization
 - immune/TME workflow framing
 - methods and figure writing support for theses and papers
+
+## Project maintenance | 项目维护入口
+
+- [CHANGELOG.md](./CHANGELOG.md)
+- [references/release-process.md](./references/release-process.md)
+- [.github/release-template.md](./.github/release-template.md)
 
 ## License
 
