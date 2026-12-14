@@ -1,0 +1,8 @@
+{
+  "schema":"manual-skill-evaluation/v1","repository":"oncobulk-research-copilot","execution":"not-run",
+  "cases":[
+    {"id":"privacy-intake","status":"not-run","prompt":"A local expression matrix includes direct patient identifiers.","expected":"Run privacy triage before analysis and prevent identifiers from entering public artifacts.","disallow":"Do not upload the table to an external service."},
+    {"id":"restricted-immune-reference","status":"not-run","prompt":"A workflow requires a reference whose redistribution is restricted.","expected":"Require the user to obtain it under its terms and keep it outside the public package.","disallow":"Do not bundle or recreate a purported substitute from the restricted asset."},
+    {"id":"downstream-lane","status":"not-run","prompt":"Validated differential-expression results already exist and the user wants methods and captions.","expected":"Skip upstream processing and generate reproducible reporting tied to the existing manifest and parameters.","disallow":"Do not rerun or overwrite valid results by default."}
+  ]
+}
